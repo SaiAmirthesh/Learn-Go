@@ -1,0 +1,15 @@
+# Compiled executables
+main.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage output
+*.test
+*.out
+coverage.*
+
+# Go workspace / vendor (uncomment if needed)
+# go.work
