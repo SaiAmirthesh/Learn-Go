@@ -1,6 +1,6 @@
 # **Go — Structs**
 
-Let's start with **Structs in Go** from scratch. We'll understand the concept, why it exists, how Go stores and handles structs, and then apply it to a practical example related to Kamui.
+Let's start with **Structs in Go** from scratch. We'll understand the concept, why it exists, how Go stores and handles structs, and then apply it to a practical device management example.
 
 By the end, you should be able to create your own data types and work with collections of structured data.
 

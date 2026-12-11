@@ -32,9 +32,9 @@ Go (Golang) is an open-source, statically typed, compiled programming language d
 | Cross-platform | Can compile for different operating systems and architectures. |
 | Simple syntax | Designed to keep code readable and maintainable. |
 
-### Why Go for Kamui?
+### Why Go for Systems & Network Programming?
 
-Go is suitable for Kamui because it provides:
+Go is well-suited for backend services, CLI tools, and networked systems because it provides:
 
 - TCP and UDP networking.
 - Goroutines for handling multiple connections.
@@ -119,7 +119,7 @@ Constants cannot be changed after declaration:
 
 ```go
 const PI = 3.14159
-const APP_NAME = "Kamui"
+const APP_NAME = "GoApp"
 ```
 
 ---
@@ -160,7 +160,7 @@ var isConnected bool = true
 ### String
 
 ```go
-var name string = "Kamui"
+var name string = "Go"
 ```
 
 Strings are immutable byte sequences. For Unicode text, remember that a string's byte length is not necessarily its character count.
